@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-h3-songlock"
+version = "0.1.0"
+description = "H3 Song Lock (beta): long MiniMax H3 music videos on the OBVPM timeline. Every take plays its part of one song, and extends carry the music on seamlessly."
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/TheBeast-Spec/minimax-h3-song-lock-comfyui"
+
+[tool.comfy]
+DisplayName = "H3 Song Lock (beta)"
