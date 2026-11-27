@@ -97,8 +97,15 @@ Use a ComfyUI version that supports MiniMax H3 and nested subgraphs. Some packs 
 | Audio VAE | `minimax_h3_audio_vae_fp32.safetensors` |
 | Live preview | `taeh3.safetensors` |
 | Latent upscaler | `minimax_h3_latent_upscaler_3d_conv_v1_fp16.safetensors` |
+| Turbo LoRA (default `lightx2v` preset) | `minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors` |
 
 Models: [Comfy-Org / MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3). If a filename differs on your machine, pick your installed file in that node.
+
+### Speed preset
+
+Generation starts on the **`lightx2v`** preset (8 steps, sampler `res_multistep`) in **4 · Model & speed settings**. It needs the [lightx2v turbo LoRA](https://huggingface.co/lightx2v/Minimax-h3-Turbo/blob/main/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors), placed directly in `models/loras` (not a subfolder). Leave the steps at 8. Without the LoRA, pick the `vanilla` preset instead: 20 steps, slower, no LoRA needed.
+
+The **MiniMax-H3 Turbo LoRA (First)** node is only used by the `larryvrh` preset. If ComfyUI flags its file as missing, pick any LoRA you have there, or get [Larryvrh's turbo LoRA](https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora).
 
 ## Tests
 
